@@ -11,6 +11,9 @@
 подготавливаете HTML-файл для последующего изучения структуры веб-страницы.
 ### Структура проекта
 * **index.html** — основной HTML-файл
+* **index2.html** — второй HTML-файл
+* **about.html** — HTML-файл для обучения созданию визитки
+* **webpageCard.html** — визитный HTML-файл
 * **README.md** — описание лабораторной работы
 * **img/** — скриншоты
 
@@ -34,4 +37,8 @@
 <hr>
 <a href="https://example.com">Ссылка</a>
 <img src="example.jpg" alt="Описание">
+<section></section>
+<ul>
+    <il>Text</il>
+</ul>
 ```
